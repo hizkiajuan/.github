@@ -31,7 +31,7 @@ Every public repository of hizkiajuan follows this. `scripts/oss-apply.ts` appli
 
 ## Releases
 
-The maintainer releases with `hzkjn-release` (the release CLI from the maintainer's private kit, `@jne-blue/kit`, run from the maintainer's machine). It reads the version from `package.json` or `Cargo.toml`, picks the bump from Conventional Commit titles since the last tag, writes `CHANGELOG.md`, runs the gate, commits `Release vX.Y.Z`, tags, pushes and creates the GitHub release. The tag push starts the release workflow, which builds and attaches the files. Versions follow SemVer, tags are `vX.Y.Z`, and before 1.0 a feature or breaking change bumps the minor version.
+The maintainer releases with `hzkjn-release` (the maintainer's private release CLI, run from the maintainer's machine). It reads the version from `package.json` or `Cargo.toml`, picks the bump from Conventional Commit titles since the last tag, writes `CHANGELOG.md`, runs the gate, commits `Release vX.Y.Z`, tags, pushes and creates the GitHub release. The tag push starts the release workflow, which builds and attaches the files. Versions follow SemVer, tags are `vX.Y.Z`, and before 1.0 a feature or breaking change bumps the minor version.
 
 ## Identity
 
